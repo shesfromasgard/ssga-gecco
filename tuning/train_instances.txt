@@ -1,0 +1,3 @@
+instancias/6M163/Scenario1/6M163_0.26R.csv
+instancias/6M140/Scenario1/6M140_0.63R.csv
+instancias/6M140/Scenario2/6M140_53C.csv

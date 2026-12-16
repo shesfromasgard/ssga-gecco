@@ -1,0 +1,70 @@
+###################################################### -*- mode: r -*- #####
+## Scenario setup for Iterated Race (iRace) - SSGA
+############################################################################
+
+## Arquivo que contem a descricao dos parametros.
+parameterFile = "./parameters.txt"
+
+## Diretorio onde o target-runner sera executado.
+execDir = "./"
+
+## Arquivo com a lista das instancias de treino (selecionadas do Mecler).
+trainInstancesFile = "./train_instances.txt"
+
+## Diretorio de instancias (deixado vazio pois usamos trainInstancesFile acima)
+trainInstancesDir = ""
+
+## Orcamento maximo de experimentos (execucoes do targetRunner).
+maxExperiments = 3000
+
+## Casas decimais consideradas para parametros reais.
+
+
+## Nivel de depuracao (0 = silencioso, mais alto = mais verboso).
+debugLevel = 0
+
+## Arquivo para salvar os resultados como dataset do R.
+logFile = "./irace.Rdata"
+
+## Script executado para cada configuracao avaliada.
+targetRunner = "./target-runner"
+
+## Tentativas extras se uma chamada ao target-runner falhar.
+targetRunnerRetries = 0
+
+## Amostra as instancias aleatoriamente (1) ou na mesma ordem (0).
+sampleInstances = 1
+
+## Tipo de teste estatistico de eliminacao: F-test ou t-test.
+testType = "F-test"
+
+## Quantas instancias sao avaliadas antes do primeiro teste de eliminacao.
+firstTest = 3
+
+## Quantas instancias entre testes de eliminacao subsequentes.
+eachTest = 1
+
+## Algoritmo estocastico (0): pode rodar a mesma instancia mais de uma vez com seeds diferentes.
+deterministic = 0
+
+## Semente do gerador de numeros aleatorios do iRace (reprodutibilidade).
+seed = 786433
+
+## Execucoes em paralelo. Ajuste para o numero de cores da sua maquina (ex: 4, 8) para acelerar.
+parallel = 30
+
+## Balanceamento de carga para execucao em paralelo.
+loadBalancing = 1
+
+## Soft restart para evitar convergencia prematura.
+softRestart = 1
+
+## Nivel de confianca para o teste estatistico de eliminacao.
+confidence = 0.95
+
+## Modo elitista ativado (preserva as melhores configuracoes entre iteracoes).
+elitist = 1
+elitistNewInstances = 1
+elitistLimit = 2
+
+############################################################################
