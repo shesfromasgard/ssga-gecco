@@ -1,0 +1,50 @@
+6173.50 27.00 30.83 174630
+
+==== RESULTADO DA EXECUÇÃO ====
+Makespan inicial: 6173.50
+Melhor makespan: 27.00
+Tempo de execução (s): 30.83
+Total de iterações: 174630
+Razão de parada: MAX_VOID
+Melhor iteração: 154630
+Iterações sem melhoria: 20000
+
+==== Estatísticas SSGA ====
+Filhos gerados: 349260
+Rejeitados por pior absoluto (childFit > worst): 243668
+Rejeitados por serem inválidos: 1519
+Sem candidatos piores para substituir (defensivo): 0
+Inseridos na população: 104073
+
+==== Busca Local (médias) ====
+swap2: n=0 avg_us=0.00 melhoras=0 ganho_total=0
+insertion: n=0 avg_us=0.00 melhoras=0 ganho_total=0
+opt2: n=0 avg_us=0.00 melhoras=0 ganho_total=0
+Melhor (por ganho_total): EMPATE
+
+==== Parametros do Algoritmo ====
+Algoritmo: SSGA (steady-state)
+Tamanho da população: 1820
+Prob. mutação por posição (swap): 0.01
+Máximo sem melhoria (MAX_VOID): 20000
+Razão de parada: MAX_VOID
+
+==== Estatísticas Ktns ====
+Ktns Antigo: 53977
+Ktns Novo: 126686
+Empates: 170718
+
+==== Parâmetros da instância ====
+Maquinas: 6
+Operacoes: 140
+Ferramentas: 70
+Capacidade Magazine: 95
+
+==== Solução ====
+Sequência de tarefas: 42|1 89|1 115|1 7|2 49|2 90|1 103|1 28|2 104|1 116|1 119|1 112|1 101|1 111|1 58|2 102|1 proximo
+21|1 40|1 67|1 27|1 22|1 26|1 43|1 65|1 29|1 114|1 79|1 95|1 17|2 96|1 107|1 29|2 94|1 57|2 93|1 92|1 72|1 97|1 54|2 proximo
+31|1 24|1 9|1 23|1 71|1 76|1 51|1 22|2 38|2 83|1 12|2 98|1 74|1 84|1 82|1 109|1 proximo
+52|1 15|1 118|1 34|1 53|1 33|1 8|1 57|1 113|1 73|1 54|1 9|2 69|1 86|1 68|1 11|2 56|2 3|2 110|1 87|1 100|1 proximo
+25|1 13|1 32|1 37|1 30|1 64|1 16|1 35|1 63|1 61|1 38|1 62|1 60|1 36|1 75|1 45|1 78|1 47|1 46|1 44|1 59|1 58|1 70|1 30|2 37|2 105|1 35|2 106|1 77|1 99|1 proximo
+6|1 28|1 11|1 2|1 17|1 39|1 3|1 4|1 117|1 14|1 12|1 18|1 1|1 10|1 5|1 7|1 55|1 6|2 56|1 20|1 19|1 50|1 48|1 49|1 66|1 41|1 91|1 81|1 108|1 55|2 120|1 80|1 88|1 85|1 proximo
+

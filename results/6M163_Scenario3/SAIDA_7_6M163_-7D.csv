@@ -1,0 +1,50 @@
+11510.76 51.00 49.29 214440
+
+==== RESULTADO DA EXECUÇÃO ====
+Makespan inicial: 11510.76
+Melhor makespan: 51.00
+Tempo de execução (s): 49.29
+Total de iterações: 214440
+Razão de parada: MAX_VOID
+Melhor iteração: 194440
+Iterações sem melhoria: 20000
+
+==== Estatísticas SSGA ====
+Filhos gerados: 428880
+Rejeitados por pior absoluto (childFit > worst): 312408
+Rejeitados por serem inválidos: 1
+Sem candidatos piores para substituir (defensivo): 0
+Inseridos na população: 116471
+
+==== Busca Local (médias) ====
+swap2: n=0 avg_us=0.00 melhoras=0 ganho_total=0
+insertion: n=0 avg_us=0.00 melhoras=0 ganho_total=0
+opt2: n=0 avg_us=0.00 melhoras=0 ganho_total=0
+Melhor (por ganho_total): EMPATE
+
+==== Parametros do Algoritmo ====
+Algoritmo: SSGA (steady-state)
+Tamanho da população: 2119
+Prob. mutação por posição (swap): 0.01
+Máximo sem melhoria (MAX_VOID): 20000
+Razão de parada: MAX_VOID
+
+==== Estatísticas Ktns ====
+Ktns Antigo: 94930
+Ktns Novo: 202885
+Empates: 135302
+
+==== Parâmetros da instância ====
+Maquinas: 6
+Operacoes: 163
+Ferramentas: 82
+Capacidade Magazine: 80
+
+==== Solução ====
+Sequência de tarefas: 31|1 17|1 51|1 58|1 87|1 88|1 117|1 78|1 106|1 89|1 70|1 68|1 71|1 148|1 69|1 159|1 140|1 149|1 105|1 98|1 143|1 150|1 138|1 139|1 144|1 proximo
+93|1 60|1 38|1 152|1 34|1 94|1 49|1 33|1 92|1 35|1 97|1 155|1 103|1 119|1 75|1 118|1 156|1 135|1 129|1 122|1 130|1 145|2 131|1 146|2 proximo
+32|1 21|1 52|1 146|1 16|1 145|1 48|1 110|1 50|1 101|1 134|1 154|1 99|1 100|1 147|1 102|1 133|1 160|1 proximo
+10|1 14|1 11|1 9|1 55|1 54|1 62|1 61|1 63|1 76|1 36|1 91|1 95|1 107|1 121|1 109|1 77|1 72|1 108|1 126|1 127|1 137|1 125|1 128|1 136|1 proximo
+7|1 22|1 15|1 23|1 47|1 8|1 29|1 24|1 25|1 13|1 67|1 73|1 37|1 59|1 86|1 85|1 112|1 115|1 111|1 114|1 84|1 153|1 74|1 124|1 116|1 123|1 120|1 proximo
+5|1 4|1 6|1 2|1 12|1 28|1 27|1 1|1 3|1 26|1 18|1 19|1 41|1 57|1 53|1 39|1 20|1 44|1 79|1 42|1 40|1 45|1 90|1 65|1 96|1 80|1 64|1 30|1 46|1 66|1 43|1 104|1 56|1 83|1 81|1 157|1 158|1 82|1 161|1 142|1 141|1 113|1 132|1 151|1 proximo
+
